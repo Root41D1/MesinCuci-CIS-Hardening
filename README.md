@@ -1,4 +1,4 @@
-# 🧼 CIS Hardening Automation: Mesin Cuci Aldi Edition
+# 🧼 CIS Hardening Automation: Mesin Cuci by Root41D1
 
 ![Bash](https://img.shields.io/badge/Script-Bash-4EAA25?style=for-the-badge&logo=gnu-bash&logoColor=white)
 ![PowerShell](https://img.shields.io/badge/Script-PowerShell-5391FE?style=for-the-badge&logo=powershell&logoColor=white)
